@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #060103;
+  --bg-secondary: #0d0205;
+  --bg-card: #120308;
+  --text-main: #ffffff;
+  --text-muted: #e2e8f0;
+  --accent-crimson: #ff1744;
+  --accent-ruby: #dc2626;
+  --accent-rose: #f43f5e;
+  --border-crimson: rgba(220, 38, 38, 0.35);
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  color-scheme: dark;
+}
+
+/* Custom Crimson Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060103;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #9f1239;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e11d48;
+}
